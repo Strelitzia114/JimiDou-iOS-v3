@@ -1,0 +1,20 @@
+name: JimiDou
+options:
+  bundleIdPrefix: studio.laowu
+  deploymentTarget:
+    iOS: "14.0"
+targets:
+  JimiDou:
+    type: application
+    platform: iOS
+    sources:
+      - path: JimiDou/Sources
+      - path: JimiDou/Resources
+        buildPhase: resources
+    info:
+      path: JimiDou/Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: studio.laowu.standoff
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
